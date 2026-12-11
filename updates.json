@@ -3,9 +3,9 @@
     "{00000000-0000-4000-ac69-ab861b78f400}": {
       "updates": [
         {
-          "version": "6.24.0",
-          "update_link": "https://ExistingConcept.github.io/aft-toolkit-firefox/xpi/aft_toolkit-6.24.0.xpi",
-          "update_hash": "sha256:3191de83c2e38e3e293c2c97184b7aa2a006c9c5fe7b2748f24af015c300ae52"
+          "version": "6.24.1",
+          "update_link": "https://ExistingConcept.github.io/aft-toolkit-firefox/xpi/aft_toolkit-6.24.1.xpi",
+          "update_hash": "sha256:bf6cc3a8ba68f4b5153548673c0011ea823083293740f32c3ce82fcee06069e6"
         }
       ]
     }
